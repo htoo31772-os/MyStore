@@ -1,0 +1,156 @@
+
+/* Main Footer */
+.store-footer {
+    width: 100%;
+    color: #ffffff;
+    overflow-x: clip;
+}
+
+.store-footer * {
+    box-sizing: border-box;
+}
+
+/* Main Footer */
+.footer-main {
+    background-color: #212121;
+    padding: 60px 0 20px;
+}
+
+.footer-column {
+    height: 100%;
+    min-width: 0;
+}
+
+.footer-column h5 {
+    color: #ffffff;
+    font-size: 1.05rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.footer-brand {
+    color: #16856a;
+    font-size: 1.75rem;
+    font-weight: 700;
+    margin-bottom: 18px;
+}
+
+.footer-column p {
+    color: #adb5bd;
+    font-size: 0.92rem;
+    line-height: 1.8;
+    margin-bottom: 0;
+}
+
+.footer-column ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-column li {
+    margin-bottom: 12px;
+}
+
+.footer-column li a,
+.footer-column li span {
+    color: #adb5bd;
+    font-size: 0.92rem;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.footer-column li a:hover {
+    color: #16856a;
+}
+
+/* Social Media */
+.footer-social {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.footer-social a {
+    width: 42px;
+    height: 42px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    background-color: transparent;
+    border: 1px solid #495057;
+    border-radius: 50%;
+    color: #ffffff;
+    font-size: 1.1rem;
+    font-weight: 700;
+    text-decoration: none;
+    transition: background-color 0.25s ease,
+        border-color 0.25s ease,
+        color 0.25s ease,
+        transform 0.25s ease;
+}
+
+.footer-social a:hover {
+    background-color: #16856a;
+    border-color: #16856a;
+    color: #ffffff;
+    transform: translateY(-4px);
+}
+
+/* Keyboard Accessibility */
+.footer-column a:focus-visible,
+.footer-social a:focus-visible {
+    outline: 2px solid #16856a;
+    outline-offset: 4px;
+}
+
+/* Copyright */
+.footer-bottom {
+    border-top: 1px solid #495057;
+    margin-top: 45px;
+    padding-top: 20px;
+    text-align: center;
+}
+
+.footer-bottom p {
+    color: #adb5bd;
+    font-size: 0.88rem;
+    margin-bottom: 0;
+}
+
+/* Tablet */
+@media (min-width: 576px) and (max-width: 991.98px) {
+    .footer-main {
+        padding-top: 55px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 575.98px) {
+    .footer-main {
+        padding: 45px 0 20px;
+    }
+
+    .footer-column h5 {
+        margin-bottom: 16px;
+    }
+
+    .footer-bottom {
+        margin-top: 32px;
+    }
+}
+
+/* Respect reduced-motion preferences */
+@media (prefers-reduced-motion: reduce) {
+    .footer-column li a,
+    .footer-social a {
+        transition: none;
+    }
+
+    .footer-social a:hover {
+        transform: none;
+    }
+}

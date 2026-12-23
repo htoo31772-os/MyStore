@@ -1,0 +1,128 @@
+.cart-page {
+    color: #212121;
+}
+
+.cart-section {
+    background-color: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    padding: 24px;
+}
+
+.cart-item {
+    padding: 16px;
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+}
+
+.cart-product-image {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    background-color: #f8f9fa;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.cart-product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    padding: 8px;
+}
+
+.summary-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 16px;
+    color: #555555;
+}
+
+.summary-total {
+    font-size: 1.1rem;
+    color: #212121;
+    margin-bottom: 0;
+}
+
+.payment-option {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px;
+    border: 1px solid #dee2e6;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.payment-option.selected {
+    border-color: #16856a;
+    background-color: #f0faf6;
+}
+
+.payment-option input {
+    accent-color: #16856a;
+}
+
+.payment-demo-box {
+    padding: 20px;
+    background-color: #f8f9fa;
+    border: 1px dashed #adb5bd;
+    border-radius: 10px;
+}
+
+.demo-qr-placeholder {
+    width: 160px;
+    height: 160px;
+    margin: 0 auto;
+    padding: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 2px dashed #16856a;
+    border-radius: 8px;
+    background-color: #ffffff;
+    overflow: hidden;
+}
+
+.demo-qr-placeholder img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.demo-qr-placeholder small {
+    font-size: 0.75rem;
+}
+
+.cart-empty,
+.cart-pending-card {
+    max-width: 560px;
+    margin: 40px auto;
+    padding: 48px 24px;
+    background-color: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+}
+
+.empty-cart-icon,
+.pending-icon {
+    font-size: 3.5rem;
+}
+
+@media (max-width: 575.98px) {
+    .cart-section {
+        padding: 16px;
+    }
+
+    .cart-item {
+        padding: 12px;
+    }
+
+    .cart-empty,
+    .cart-pending-card {
+        padding: 32px 18px;
+        margin: 16px auto;
+    }
+}
